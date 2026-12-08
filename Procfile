@@ -1,0 +1,1 @@
+web: gunicorn hack_wa:app

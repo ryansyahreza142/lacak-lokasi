@@ -1,0 +1,6 @@
+phonenumbers
+opencage
+folium
+Flask
+requests
+gunicorn
